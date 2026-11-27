@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Selecting Elements</title>
+  </head>
+  <body>
+    <!-- <h1 id="heading">Selecting Elements</h1>
+    <aisde class="main">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Impedit ad magni suscipit aut vero. Repudiandae similique odit eum recusandae. Impedit, molestias distinctio. Delectus et laborum ipsa, ab molestias pariatur quidem.</p>
+    </aisde>
+    <ul id="container">
+        <li>Main</li>
+        <ul class="listing">
+            <li>Food</li>
+            <li>Clothes</li>
+            <li>Shoes</li>
+        </ul>
+        <li>Sup</li>
+        <ul>
+            <li>Phones</li>
+            <li>Laptops</li>
+        </ul>
+    </ul> -->
+    <section id="team-section" class="team-container">
+      <h2 class="section-title">Meet Our Team</h2>
+
+      <div class="team-grid">
+        <!-- Member 1 -->
+        <div id="member-1" class="member-card">
+          <h3 class="member-name">Chidi Okafor</h3>
+          <p class="member-role">Frontend Developer</p>
+          <span class="member-status status-active">Active</span>
+
+          <div class="controls">
+            <label
+              >Status:
+              <select class="status-select">
+                <option value="active" selected>Active</option>
+                <option value="away">Away</option>
+                <option value="offline">Offline</option>
+              </select>
+            </label>
+            <button class="role-btn">Promote Role</button>
+          </div>
+        </div>
+
+        <!-- Member 2 -->
+        <div id="member-2" class="member-card">
+          <h3 class="member-name">Amina Bello</h3>
+          <p class="member-role">UI/UX Designer</p>
+          <span class="member-status status-away">Away</span>
+
+          <div class="controls">
+            <label
+              >Status:
+              <select class="status-select">
+                <option value="active">Active</option>
+                <option value="away" selected>Away</option>
+                <option value="offline">Offline</option>
+              </select>
+            </label>
+            <button class="role-btn">Promote Role</button>
+          </div>
+        </div>
+
+        <!-- Member 3 -->
+        <div id="member-3" class="member-card">
+          <h3 class="member-name">Tunde Adeyemi</h3>
+          <p class="member-role">Backend Engineer</p>
+          <span class="member-status status-offline">Offline</span>
+
+          <div class="controls">
+            <label
+              >Status:
+              <select class="status-select">
+                <option value="active">Active</option>
+                <option value="away">Away</option>
+                <option value="offline" selected>Offline</option>
+              </select>
+            </label>
+            <button class="role-btn">Promote Role</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="./script.js"></script>
+</html>
