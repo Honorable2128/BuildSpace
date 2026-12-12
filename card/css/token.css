@@ -1,0 +1,52 @@
+:root {
+  --color-background: #e8e8ea;
+  --color-primary: #3a083af3;
+  --color-secondary: #af76af5e;
+  --color-error: #800;
+  --color-active: #681b68;
+  --card-background-color: #47289d;
+  -background-color-panel: #160a24;
+  --background-panel:
+    radial-gradient(
+      circle at 30% 18%,
+      rgba(74, 24, 92, 0.7) 0%,
+      transparent 52%
+    ),
+    radial-gradient(
+      circle at 20% 18%,
+      rgba(35, 52, 84, 0.65) 0%,
+      transparent 50%
+    ),
+    linear-gradient(180deg, #1f082e 0%, #140b24 55%, #1c0b29 100%);
+  --card-background-image:
+    radial-gradient(
+      circle at 82% 28%,
+      rgba(235, 118, 134, 0.85) 0%,
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 82% 28%,
+      rgba(77, 155, 224, 0.85) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 82% 28%,
+      rgba(164, 57, 176, 0.9) 0%,
+      transparent 50%
+    ),
+    linear-gradient(135deg, #4f31b8 0%, #371c87 60%, #441d80 100%);
+  --card-text: #e0dcdcab;
+  --back-card-base: linear-gradient(180deg, #d7d8dd 0%, #b8bbc2 100%);
+  --magnetic-strip: #2f2f2f;
+  --cvv-strip: #adb5be;
+
+  --font-body: sans-serif;
+  --text-font: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* :root {
+    --color-background: #030303;
+    --color-primary: #aa29aaf3;
+  } */
+}
