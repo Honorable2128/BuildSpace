@@ -48,7 +48,7 @@ body {
   border-radius: 4px;
   padding: 2px 8px;
   position: absolute;
-  left:80px;
+  left: 80px;
   top: 80px;
 }
 
@@ -112,7 +112,7 @@ body {
   align-items: center;
   justify-content: center;
   position: absolute;
-  left:120px;
+  left: 120px;
   top: 180px;
 }
 
@@ -214,12 +214,130 @@ button {
   font-size: 9px;
 }
 
-.error{
+.error {
   border: 1px solid red !important;
 }
 
-.err-name, .err-number{
+.err-name,
+.err-number,
+.err-detail,
+.err-cvc {
   color: var(--color-error);
   font-size: 9px;
 }
 
+@media (max-width: 320px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .side-left {
+    width: 100%;
+    height: 210px;
+  }
+
+  .back-card {
+    width: 230px;
+    height: 125px;
+    top: 24px;
+    left: auto;
+    right: 12px;
+    z-index: 1;
+  }
+
+  .gray {
+    font-size: 9px;
+    padding: 3px 6px;
+  }
+
+  .front-card {
+    width: 230px;
+    height: 125px;
+    top: 100px;
+    left: 12px;
+    z-index: 2;
+    padding: 12px 14px;
+    justify-content: space-between;
+  }
+
+  .card-number {
+    padding-top: 8px;
+  }
+
+  .front-card h2 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .card-down p {
+    font-size: 8px;
+  }
+
+  .side-right {
+    width: 100%;
+    padding: 45px 12px 24px;
+  }
+
+  .details-container {
+    margin: 0;
+    width: 100%;
+    padding: 0;
+    gap: 10px;
+  }
+
+  form {
+    width: 100%;
+    gap: 12px;
+  }
+
+  label {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+
+  input,
+  .card-date,
+  button {
+    width: 100%;
+  }
+
+  input {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  .card-date {
+    gap: 8px;
+    padding-right: 0;
+    align-items: flex-start;
+  }
+
+  .card-date label {
+    font-size: 10px;
+  }
+
+  .card-left {
+    width: 55%;
+  }
+
+  .card-right {
+    width: 45%;
+  }
+
+  .card-left input {
+    width: 45%;
+    padding: 9px 6px;
+    text-align: center;
+  }
+
+  .card-right input {
+    width: 100%;
+  }
+
+  button {
+    padding: 12px;
+    font-size: 14px;
+    margin-top: 6px;
+  }
+}
