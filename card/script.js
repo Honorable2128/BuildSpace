@@ -8,7 +8,7 @@ const nameError = document.querySelector(".err-name");
 const numberError = document.querySelector(".err-number");
 const detailEl = document.querySelector(".err-detail");
 const cvcError = document.querySelector(".err-cvc");
-
+  
 formEl.addEventListener("submit", (e) => {
   e.preventDefault();
 

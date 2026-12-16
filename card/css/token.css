@@ -44,9 +44,9 @@
   --text-font: 10px;
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --color-background: #030303;
     --color-primary: #aa29aaf3;
   }
-}
+} */
